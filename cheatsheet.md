@@ -150,6 +150,8 @@ min-h-screen
   Click Me
 </button>
 
+# example to understand the tailwindccs
+
 
 <!DOCTYPE html>
 <html lang="en">
