@@ -149,3 +149,132 @@ min-h-screen
 <button class="bg-indigo-600 text-white px-6 py-2 rounded-lg hover:bg-indigo-700 transition">
   Click Me
 </button>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tailwind CSS Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md px-6 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-blue-600">TailwindSite</h1>
+    <ul class="hidden md:flex gap-6 font-medium">
+      <li class="hover:text-blue-500 cursor-pointer">Home</li>
+      <li class="hover:text-blue-500 cursor-pointer">Features</li>
+      <li class="hover:text-blue-500 cursor-pointer">Pricing</li>
+      <li class="hover:text-blue-500 cursor-pointer">Contact</li>
+    </ul>
+    <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">
+      Login
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="flex flex-col md:flex-row items-center px-8 py-16 gap-10">
+    <div class="md:w-1/2">
+      <h2 class="text-4xl font-extrabold mb-4">
+        Build Faster with <span class="text-blue-600">Tailwind CSS</span>
+      </h2>
+      <p class="text-gray-600 mb-6">
+        Utility-first CSS framework to build modern UI without writing custom CSS.
+      </p>
+      <div class="flex gap-4">
+        <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:scale-105 transition">
+          Get Started
+        </button>
+        <button class="border border-blue-600 text-blue-600 px-6 py-3 rounded-lg hover:bg-blue-50">
+          Learn More
+        </button>
+      </div>
+    </div>
+
+    <div class="md:w-1/2">
+      <div class="bg-blue-100 p-10 rounded-xl shadow-lg text-center">
+        <p class="text-xl font-semibold">🔥 No CSS Files</p>
+        <p class="mt-2 text-gray-600">Everything using classes</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="px-8 py-16 bg-white">
+    <h3 class="text-3xl font-bold text-center mb-12">Features</h3>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-gray-100 p-6 rounded-lg shadow hover:shadow-xl transition">
+        <h4 class="text-xl font-semibold mb-2">⚡ Fast</h4>
+        <p class="text-gray-600">No context switching, write styles directly.</p>
+      </div>
+
+      <div class="bg-gray-100 p-6 rounded-lg shadow hover:shadow-xl transition">
+        <h4 class="text-xl font-semibold mb-2">📱 Responsive</h4>
+        <p class="text-gray-600">Mobile-first utilities built-in.</p>
+      </div>
+
+      <div class="bg-gray-100 p-6 rounded-lg shadow hover:shadow-xl transition">
+        <h4 class="text-xl font-semibold mb-2">🎨 Customizable</h4>
+        <p class="text-gray-600">Fully customizable using config.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="px-8 py-16 bg-gray-50">
+    <h3 class="text-3xl font-bold text-center mb-12">Pricing</h3>
+
+    <div class="flex flex-col md:flex-row gap-8 justify-center">
+      <div class="bg-white p-8 rounded-xl shadow w-72 text-center">
+        <h4 class="text-xl font-bold mb-2">Free</h4>
+        <p class="text-3xl font-extrabold mb-4">₹0</p>
+        <button class="bg-blue-600 text-white w-full py-2 rounded hover:bg-blue-700">
+          Choose
+        </button>
+      </div>
+
+      <div class="bg-blue-600 text-white p-8 rounded-xl shadow w-72 text-center scale-105">
+        <h4 class="text-xl font-bold mb-2">Pro</h4>
+        <p class="text-3xl font-extrabold mb-4">₹499</p>
+        <button class="bg-white text-blue-600 w-full py-2 rounded hover:bg-gray-100">
+          Choose
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="px-8 py-16 bg-white">
+    <h3 class="text-3xl font-bold text-center mb-8">Contact Us</h3>
+
+    <form class="max-w-md mx-auto bg-gray-100 p-6 rounded-lg shadow">
+      <input
+        type="text"
+        placeholder="Your Name"
+        class="w-full mb-4 p-3 rounded border focus:outline-none focus:ring-2 focus:ring-blue-500"
+      />
+      <input
+        type="email"
+        placeholder="Email"
+        class="w-full mb-4 p-3 rounded border focus:outline-none focus:ring-2 focus:ring-blue-500"
+      />
+      <textarea
+        placeholder="Message"
+        class="w-full mb-4 p-3 rounded border focus:outline-none focus:ring-2 focus:ring-blue-500"
+      ></textarea>
+      <button class="bg-blue-600 text-white w-full py-3 rounded hover:bg-blue-700">
+        Send Message
+      </button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-6">
+    <p class="text-sm">© 2026 TailwindSite. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
